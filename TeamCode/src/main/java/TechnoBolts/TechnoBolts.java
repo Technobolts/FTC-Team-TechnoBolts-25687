@@ -204,22 +204,10 @@ public class TechnoBolts extends LinearOpMode {
             arm.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
 
 
-
-
 //            arm.setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.FLOAT);
 //            if (arm.getCurrentPosition() < 5000) {
             arm.setPower(-gamepad2.right_stick_y);
 //            }
-
-
-
-
-
-
-
-
-
-
 
 
 
