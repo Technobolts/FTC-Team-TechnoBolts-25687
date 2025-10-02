@@ -28,8 +28,6 @@ public class TechnoBolts extends LinearOpMode {
     public void runOpMode() {
 
 
-        //This is Siya
-
 
         // Initialize the hardware variables. Note that the strings used here must correspond
         // to the names assigned during the robot configuration step on the DS or RC devices.
